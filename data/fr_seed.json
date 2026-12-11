@@ -1,0 +1,16 @@
+{
+ "_note": "France, prix reel du lait paye aux producteurs, EUR per 1000 litres, excluding VAT. Sheep: FranceAgriMer enquete mensuelle laitiere, campaign October to September, all milks, as reported by Institut de l'Elevage (Reussir Patre). Goat: Institut de l'Elevage quarterly survey, calendar-year average price paid. Update by hand when a new annual figure is published.",
+ "sh": {
+  "2020": 1002,
+  "2022": 1056,
+  "2023": 1181,
+  "2024": 1237,
+  "2025": 1291
+ },
+ "gt": {
+  "2022": 828,
+  "2023": 900,
+  "2024": 912,
+  "2025": 920
+ }
+}
